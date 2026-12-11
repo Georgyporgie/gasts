@@ -274,11 +274,9 @@ function showVideo(path) {
     sunset.setHours(18,30,0);
   }
 
-  const isWeekend =
+  
    const isWeekend =
-    (day === 6 || day === 0) ||
-    (day === 5 && hour >= 21) ||
-    (day === 0 && hour < 21);
+   (day === 6 || (day === 5 && hour >= 21) || (day === 0 && hour < 21))
 
   let djActive = false;
   let realDjActive = false;   // ⭐ NEW FLAG
